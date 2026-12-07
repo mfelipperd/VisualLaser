@@ -1,63 +1,63 @@
 {
   "site": "sc-domain:visuallaser.med.br",
-  "generatedAt": "2026-11-30T10:16:43.672Z",
+  "generatedAt": "2026-12-07T10:16:44.215Z",
   "currentPeriod": {
-    "startDate": "2026-10-31",
-    "endDate": "2026-11-27",
-    "clicks": 194,
-    "impressions": 7360,
-    "ctr": 0.026358695652173914,
-    "position": 6.799320652173913
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-04",
+    "clicks": 211,
+    "impressions": 8171,
+    "ctr": 0.02582303267653898,
+    "position": 7.3889364826826585
   },
   "previousPeriod": {
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-30",
-    "clicks": 226,
-    "impressions": 6093,
-    "ctr": 0.03709174462497949,
-    "position": 6.891022484818644
+    "startDate": "2026-10-10",
+    "endDate": "2026-11-06",
+    "clicks": 221,
+    "impressions": 5952,
+    "ctr": 0.03713037634408602,
+    "position": 6.716229838709677
   },
   "topQueryMovers": {
     "gainers": [
       {
         "key": "oftalmologista em belém unimed",
-        "clicks": 3,
+        "clicks": 4,
         "impressions": 47,
-        "ctr": 0.06382978723404255,
-        "position": 6.531914893617022,
+        "ctr": 0.0851063829787234,
+        "position": 6.574468085106383,
+        "clicksDelta": 4,
+        "positionDelta": -0.2978723404255321,
+        "isNew": false
+      },
+      {
+        "key": "visual laser belem",
+        "clicks": 12,
+        "impressions": 64,
+        "ctr": 0.1875,
+        "position": 1.1875,
         "clicksDelta": 3,
-        "positionDelta": -1.1271760154738875,
+        "positionDelta": 0.1482843137254901,
         "isNew": false
       },
       {
         "key": "clínica visual laser",
         "clicks": 3,
-        "impressions": 48,
-        "ctr": 0.0625,
+        "impressions": 42,
+        "ctr": 0.07142857142857142,
         "position": 1,
         "clicksDelta": 1,
-        "positionDelta": -0.37142857142857144,
+        "positionDelta": -0.27659574468085113,
         "isNew": false
       },
       {
-        "key": "cirurgia refrativa belem",
+        "key": "clinica laser",
         "clicks": 1,
-        "impressions": 31,
-        "ctr": 0.03225806451612903,
-        "position": 1.5483870967741935,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 2.333333333333333,
         "clicksDelta": 1,
-        "positionDelta": null,
-        "isNew": true
-      },
-      {
-        "key": "clinica laser oftalmologica",
-        "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 10.5,
-        "clicksDelta": 1,
-        "positionDelta": null,
-        "isNew": true
+        "positionDelta": 0.33333333333333304,
+        "isNew": false
       },
       {
         "key": "clinica laser vision",
@@ -65,6 +65,36 @@
         "impressions": 3,
         "ctr": 0.3333333333333333,
         "position": 1,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clinicas oftalmologicas",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 11.333333333333334,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clínica oftalmo laser",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clínica oftalmologica",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 8,
         "clicksDelta": 1,
         "positionDelta": null,
         "isNew": true
@@ -80,23 +110,13 @@
         "isNew": false
       },
       {
-        "key": "oftalmo",
-        "clicks": 1,
-        "impressions": 47,
-        "ctr": 0.02127659574468085,
-        "position": 5.319148936170213,
-        "clicksDelta": 1,
-        "positionDelta": -4.419981498612397,
-        "isNew": false
-      },
-      {
         "key": "oftalmologista pela unimed",
         "clicks": 1,
         "impressions": 7,
         "ctr": 0.14285714285714285,
-        "position": 3.857142857142857,
+        "position": 4.142857142857142,
         "clicksDelta": 1,
-        "positionDelta": -0.6428571428571428,
+        "positionDelta": -0.5238095238095237,
         "isNew": false
       },
       {
@@ -110,115 +130,115 @@
         "isNew": true
       },
       {
-        "key": "oftalmologista unimed belém",
-        "clicks": 1,
-        "impressions": 21,
-        "ctr": 0.047619047619047616,
-        "position": 5.285714285714286,
-        "clicksDelta": 1,
-        "positionDelta": -2.1071428571428577,
-        "isNew": false
-      },
-      {
         "key": "oftamologista",
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 0.09090909090909091,
-        "position": 9.818181818181818,
+        "impressions": 13,
+        "ctr": 0.07692307692307693,
+        "position": 9.76923076923077,
         "clicksDelta": 1,
-        "positionDelta": -0.08181818181818201,
+        "positionDelta": -0.98076923076923,
         "isNew": false
       }
     ],
     "losers": [
       {
-        "key": "clinica visual laser",
-        "clicks": 5,
-        "impressions": 74,
-        "ctr": 0.06756756756756757,
-        "position": 4.108108108108108,
-        "clicksDelta": -4,
-        "positionDelta": -0.7943309162821359,
-        "isNew": false
-      },
-      {
         "key": "visual laser",
-        "clicks": 82,
-        "impressions": 742,
-        "ctr": 0.1105121293800539,
-        "position": 1.7358490566037736,
-        "clicksDelta": -3,
-        "positionDelta": -0.014807111375228832,
+        "clicks": 78,
+        "impressions": 739,
+        "ctr": 0.10554803788903924,
+        "position": 1.6048714479025712,
+        "clicksDelta": -18,
+        "positionDelta": -0.15543783044794424,
         "isNew": false
       },
       {
-        "key": "visual laser belém",
+        "key": "visual laser telefone",
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 1,
-        "clicksDelta": -2,
-        "positionDelta": -0.05263157894736836,
+        "position": 2.5,
+        "clicksDelta": -3,
+        "positionDelta": 1.1428571428571428,
         "isNew": false
       },
       {
-        "key": "oftalmologista em belém preço",
+        "key": "oftalmologista belém unimed",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 7,
         "ctr": 0,
-        "position": 14.421052631578947,
+        "position": 5.142857142857143,
         "clicksDelta": -2,
-        "positionDelta": 3.5301435406698563,
-        "isNew": false
-      },
-      {
-        "key": "oftalmologista",
-        "clicks": 0,
-        "impressions": 577,
-        "ctr": 0,
-        "position": 9.504332755632582,
-        "clicksDelta": -2,
-        "positionDelta": -0.334701449598807,
+        "positionDelta": -1.4196428571428568,
         "isNew": false
       },
       {
         "key": "visual lazer",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 2.4,
+        "position": 2.2727272727272725,
         "clicksDelta": -1,
-        "positionDelta": 0.5999999999999999,
+        "positionDelta": -0.3272727272727276,
         "isNew": false
       },
       {
-        "key": "valor",
+        "key": "visual laser belém",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 16,
         "ctr": 0,
-        "position": 1,
+        "position": 20.375,
         "clicksDelta": -1,
-        "positionDelta": -1,
+        "positionDelta": 19.303571428571427,
+        "isNew": false
+      },
+      {
+        "key": "oftalmologista unimed belém",
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 5.190476190476191,
+        "clicksDelta": -1,
+        "positionDelta": -1.8095238095238093,
         "isNew": false
       },
       {
         "key": "oftalmologista unimed",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0,
-        "position": 4.454545454545455,
+        "position": 4.1,
         "clicksDelta": -1,
-        "positionDelta": -1.2513368983957216,
+        "positionDelta": -1.370588235294118,
         "isNew": false
       },
       {
-        "key": "laser oftalmologia",
+        "key": "oftalmologista em belém preço",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 14.095238095238095,
+        "clicksDelta": -1,
+        "positionDelta": 2.93968253968254,
+        "isNew": false
+      },
+      {
+        "key": "oftalmologista",
+        "clicks": 0,
+        "impressions": 631,
+        "ctr": 0,
+        "position": 9.60380348652932,
+        "clicksDelta": -1,
+        "positionDelta": -0.29949840026313446,
+        "isNew": false
+      },
+      {
+        "key": "oftalmo bradesco saude",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1,
+        "position": 14,
         "clicksDelta": -1,
-        "positionDelta": -1,
+        "positionDelta": 12,
         "isNew": false
       },
       {
@@ -228,67 +248,87 @@
         "ctr": 0,
         "position": 9,
         "clicksDelta": -1,
-        "positionDelta": -1.1428571428571423,
+        "positionDelta": -0.8000000000000007,
         "isNew": false
       },
       {
-        "key": "visual laser telefone",
-        "clicks": 1,
-        "impressions": 15,
-        "ctr": 0.06666666666666667,
-        "position": 1.8666666666666667,
+        "key": "clinica laser oftalmologica",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46,
         "clicksDelta": -1,
-        "positionDelta": 0.5666666666666667,
+        "positionDelta": 35.5,
+        "isNew": false
+      },
+      {
+        "key": "cirurgia refrativa belem",
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 1.3888888888888888,
+        "clicksDelta": -1,
+        "positionDelta": -1.1111111111111112,
         "isNew": false
       },
       {
         "key": "psvl",
         "clicks": 1,
-        "impressions": 9,
-        "ctr": 0.1111111111111111,
-        "position": 3.6666666666666665,
+        "impressions": 11,
+        "ctr": 0.09090909090909091,
+        "position": 3.6363636363636362,
         "clicksDelta": -1,
-        "positionDelta": 2.25,
+        "positionDelta": 2.414141414141414,
         "isNew": false
       },
       {
-        "key": "visual laser belem",
-        "clicks": 11,
-        "impressions": 54,
-        "ctr": 0.2037037037037037,
-        "position": 1.2407407407407407,
+        "key": "clinica visual laser",
+        "clicks": 6,
+        "impressions": 73,
+        "ctr": 0.0821917808219178,
+        "position": 3.095890410958904,
         "clicksDelta": -1,
-        "positionDelta": 0.2407407407407407,
+        "positionDelta": -2.2053144083182046,
         "isNew": false
       }
     ],
     "new": [
-      {
-        "key": "cirurgia refrativa belem",
-        "clicks": 1,
-        "impressions": 31,
-        "ctr": 0.03225806451612903,
-        "position": 1.5483870967741935,
-        "clicksDelta": 1,
-        "positionDelta": null,
-        "isNew": true
-      },
-      {
-        "key": "clinica laser oftalmologica",
-        "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 10.5,
-        "clicksDelta": 1,
-        "positionDelta": null,
-        "isNew": true
-      },
       {
         "key": "clinica laser vision",
         "clicks": 1,
         "impressions": 3,
         "ctr": 0.3333333333333333,
         "position": 1,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clinicas oftalmologicas",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 11.333333333333334,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clínica oftalmo laser",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1,
+        "clicksDelta": 1,
+        "positionDelta": null,
+        "isNew": true
+      },
+      {
+        "key": "clínica oftalmologica",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 8,
         "clicksDelta": 1,
         "positionDelta": null,
         "isNew": true
@@ -308,63 +348,43 @@
   "topPageMovers": {
     "gainers": [
       {
-        "key": "https://visuallaser.med.br/convenios/unimed",
-        "clicks": 13,
-        "impressions": 561,
-        "ctr": 0.023172905525846704,
-        "position": 5.7272727272727275,
-        "clicksDelta": 5,
-        "positionDelta": -1.2351332877648664,
+        "key": "https://visuallaser.med.br/contato",
+        "clicks": 24,
+        "impressions": 1221,
+        "ctr": 0.019656019656019656,
+        "position": 2.8460278460278463,
+        "clicksDelta": 6,
+        "positionDelta": -1.4566878089242303,
         "isNew": false
       },
       {
         "key": "https://visuallaser.med.br/servicos",
         "clicks": 4,
-        "impressions": 442,
-        "ctr": 0.00904977375565611,
-        "position": 2.9230769230769234,
+        "impressions": 510,
+        "ctr": 0.00784313725490196,
+        "position": 3.462745098039216,
         "clicksDelta": 4,
-        "positionDelta": -2.374111831943157,
+        "positionDelta": -0.8971164936562861,
         "isNew": false
       },
       {
-        "key": "https://www.visuallaser.med.br/perguntas-frequentes",
-        "clicks": 2,
-        "impressions": 238,
-        "ctr": 0.008403361344537815,
-        "position": 3.1050420168067228,
-        "clicksDelta": 2,
-        "positionDelta": -2.6781747664100606,
-        "isNew": false
-      },
-      {
-        "key": "https://visuallaser.med.br/servicos/exames-oftalmologicos",
+        "key": "https://visuallaser.med.br/convenios/bradesco-saude",
         "clicks": 5,
-        "impressions": 290,
-        "ctr": 0.017241379310344827,
-        "position": 8.144827586206898,
-        "clicksDelta": 1,
-        "positionDelta": -2.4533998879437675,
-        "isNew": false
-      },
-      {
-        "key": "https://visuallaser.med.br/convenios/sulamerica",
-        "clicks": 2,
-        "impressions": 57,
-        "ctr": 0.03508771929824561,
-        "position": 4.7368421052631575,
-        "clicksDelta": 1,
-        "positionDelta": 1.7368421052631575,
+        "impressions": 114,
+        "ctr": 0.043859649122807015,
+        "position": 6.508771929824562,
+        "clicksDelta": 2,
+        "positionDelta": 0.4881533731235308,
         "isNew": false
       },
       {
         "key": "https://visuallaser.med.br/convenios/assefaz",
         "clicks": 1,
-        "impressions": 3,
-        "ctr": 0.3333333333333333,
-        "position": 5.333333333333333,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 5.5,
         "clicksDelta": 1,
-        "positionDelta": -0.666666666666667,
+        "positionDelta": -0.16666666666666696,
         "isNew": false
       },
       {
@@ -376,67 +396,67 @@
         "clicksDelta": 1,
         "positionDelta": null,
         "isNew": true
+      },
+      {
+        "key": "https://www.visuallaser.med.br/servicos/tratamento-catarata",
+        "clicks": 1,
+        "impressions": 19,
+        "ctr": 0.05263157894736842,
+        "position": 5.052631578947368,
+        "clicksDelta": 1,
+        "positionDelta": 0.38596491228070207,
+        "isNew": false
       }
     ],
     "losers": [
       {
-        "key": "https://visuallaser.med.br/",
-        "clicks": 123,
-        "impressions": 6185,
-        "ctr": 0.01988682295877122,
-        "position": 6.81018593371059,
-        "clicksDelta": -18,
-        "positionDelta": 0.1438479333161906,
-        "isNew": false
-      },
-      {
         "key": "https://visuallaser.med.br/equipe",
-        "clicks": 29,
-        "impressions": 1326,
-        "ctr": 0.021870286576168928,
-        "position": 4.079939668174962,
-        "clicksDelta": -8,
-        "positionDelta": -2.4655790333070424,
+        "clicks": 31,
+        "impressions": 1366,
+        "ctr": 0.022693997071742314,
+        "position": 3.94289897510981,
+        "clicksDelta": -5,
+        "positionDelta": -2.1801111551362102,
         "isNew": false
       },
       {
-        "key": "https://visuallaser.med.br/servicos/cirurgias-refrativas",
-        "clicks": 0,
-        "impressions": 118,
-        "ctr": 0,
-        "position": 6.788135593220339,
-        "clicksDelta": -6,
-        "positionDelta": -1.4391371340523875,
+        "key": "https://visuallaser.med.br/servicos/exames-oftalmologicos",
+        "clicks": 2,
+        "impressions": 286,
+        "ctr": 0.006993006993006993,
+        "position": 7.839160839160839,
+        "clicksDelta": -4,
+        "positionDelta": -2.607979542121657,
+        "isNew": false
+      },
+      {
+        "key": "https://visuallaser.med.br/",
+        "clicks": 136,
+        "impressions": 6824,
+        "ctr": 0.01992966002344666,
+        "position": 7.202227432590856,
+        "clicksDelta": -4,
+        "positionDelta": 0.716217700230759,
         "isNew": false
       },
       {
         "key": "https://visuallaser.med.br/psvl",
         "clicks": 1,
-        "impressions": 98,
-        "ctr": 0.01020408163265306,
-        "position": 4.520408163265306,
-        "clicksDelta": -6,
-        "positionDelta": -1.1266506602641062,
-        "isNew": false
-      },
-      {
-        "key": "https://visuallaser.med.br/contato",
-        "clicks": 19,
-        "impressions": 1191,
-        "ctr": 0.01595298068849706,
-        "position": 2.702770780856423,
+        "impressions": 102,
+        "ctr": 0.00980392156862745,
+        "position": 6.764705882352941,
         "clicksDelta": -3,
-        "positionDelta": -2.253145692461442,
+        "positionDelta": 0.7950089126559714,
         "isNew": false
       },
       {
-        "key": "https://visuallaser.med.br/convenios/bradesco-saude",
-        "clicks": 2,
-        "impressions": 98,
-        "ctr": 0.02040816326530612,
-        "position": 5.408163265306122,
+        "key": "https://visuallaser.med.br/servicos/cirurgias-refrativas",
+        "clicks": 1,
+        "impressions": 157,
+        "ctr": 0.006369426751592357,
+        "position": 8.471337579617835,
         "clicksDelta": -2,
-        "positionDelta": -0.3775510204081636,
+        "positionDelta": 0.12565856727215596,
         "isNew": false
       },
       {
@@ -452,21 +472,21 @@
       {
         "key": "https://visuallaser.med.br/oftalmologista-bel%C3%A9m",
         "clicks": 0,
-        "impressions": 439,
+        "impressions": 478,
         "ctr": 0,
-        "position": 4.1526195899772205,
+        "position": 5.309623430962343,
         "clicksDelta": -1,
-        "positionDelta": -1.5586266106306823,
+        "positionDelta": 0.03489815623706871,
         "isNew": false
       },
       {
         "key": "https://visuallaser.med.br/empresa",
         "clicks": 0,
-        "impressions": 637,
+        "impressions": 660,
         "ctr": 0,
-        "position": 4.591836734693878,
+        "position": 4.218181818181819,
         "clicksDelta": -1,
-        "positionDelta": -3.121167749611055,
+        "positionDelta": -2.830029690371836,
         "isNew": false
       },
       {
@@ -474,9 +494,19 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 8,
+        "position": 3.5,
         "clicksDelta": -1,
-        "positionDelta": 3,
+        "positionDelta": -3.5,
+        "isNew": false
+      },
+      {
+        "key": "https://visuallaser.med.br/convenios/sulamerica",
+        "clicks": 1,
+        "impressions": 63,
+        "ctr": 0.015873015873015872,
+        "position": 5.428571428571429,
+        "clicksDelta": -1,
+        "positionDelta": 1.8571428571428572,
         "isNew": false
       }
     ]
@@ -484,78 +514,103 @@
   "missedClickOpportunities": [
     {
       "query": "oftalmologista",
-      "impressions": 577,
-      "position": 9.504332755632582
+      "impressions": 631,
+      "position": 9.60380348652932
     },
     {
       "query": "oftalmologista belem",
-      "impressions": 176,
-      "position": 12.375
+      "impressions": 223,
+      "position": 12.434977578475337
     },
     {
       "query": "clinica oftalmologica belem",
-      "impressions": 87,
-      "position": 11.32183908045977
-    },
-    {
-      "query": "oftalmologista 24 horas belém",
-      "impressions": 59,
-      "position": 7.271186440677966
+      "impressions": 136,
+      "position": 10.676470588235293
     },
     {
       "query": "avaliações sobre visual laser",
-      "impressions": 56,
-      "position": 6.392857142857143
-    },
-    {
-      "query": "cirurgia refrativa",
-      "impressions": 55,
-      "position": 4.4363636363636365
+      "impressions": 68,
+      "position": 6.161764705882353
     },
     {
       "query": "clínica oftalmologista em belém",
-      "impressions": 52,
-      "position": 12.038461538461538
+      "impressions": 66,
+      "position": 10.833333333333334
+    },
+    {
+      "query": "cirurgia refrativa",
+      "impressions": 51,
+      "position": 4.333333333333334
+    },
+    {
+      "query": "oftalmologista 24 horas belém",
+      "impressions": 49,
+      "position": 8.081632653061224
     },
     {
       "query": "clinica oftalmologica",
-      "impressions": 38,
-      "position": 8.5
+      "impressions": 44,
+      "position": 7.863636363636363
+    },
+    {
+      "query": "clinica de olhos",
+      "impressions": 42,
+      "position": 9.285714285714286
     },
     {
       "query": "oftalmologista em belém preço",
-      "impressions": 38,
-      "position": 14.421052631578947
+      "impressions": 42,
+      "position": 14.095238095238095
+    },
+    {
+      "query": "cirurgia refrativa belem",
+      "impressions": 36,
+      "position": 1.3888888888888888
     },
     {
       "query": "cirurgia refrativa em belem",
       "impressions": 35,
-      "position": 2.6
+      "position": 2.6571428571428575
     },
     {
       "query": "oftalmologia",
-      "impressions": 30,
-      "position": 7.7
-    },
-    {
-      "query": "clinica de olhos",
-      "impressions": 28,
-      "position": 10.142857142857142
+      "impressions": 34,
+      "position": 7.676470588235294
     },
     {
       "query": "lasik",
-      "impressions": 28,
-      "position": 2.2857142857142856
+      "impressions": 33,
+      "position": 2.3636363636363633
+    },
+    {
+      "query": "exame de vista belem",
+      "impressions": 31,
+      "position": 8.64516129032258
     },
     {
       "query": "clínica dos olhos",
-      "impressions": 25,
-      "position": 10.84
+      "impressions": 27,
+      "position": 10.851851851851851
     },
     {
-      "query": "oftalmologista perto de mim",
-      "impressions": 25,
-      "position": 11.08
+      "query": "clinica de oftalmologia",
+      "impressions": 21,
+      "position": 9.238095238095237
+    },
+    {
+      "query": "clínica oftalmologista",
+      "impressions": 21,
+      "position": 5.761904761904762
+    },
+    {
+      "query": "oftalmologista unimed belém",
+      "impressions": 21,
+      "position": 5.190476190476191
+    },
+    {
+      "query": "clínica de olhos",
+      "impressions": 20,
+      "position": 9.55
     }
   ]
 }
